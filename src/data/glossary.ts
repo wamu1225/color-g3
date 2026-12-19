@@ -151,7 +151,7 @@ export const glossary: Record<string, Term> = {
   'contrast': {
     id: 'contrast',
     term: '対比（たいひ）',
-    explanation: '近くにある色どうしが影響し合い、違いが強調されて見える現象。色みの差が強まる色相対比、明るさの差が強まる明度対比、あざやかさの差が強まる彩度対比、補色どうしが鮮明になる補色対比、境目がちらつく縁辺対比などがある。',
+    explanation: '近くにある色どうしが影響し合い、違いが強調されて見える現象。色みの差が強まる色相対比、明るさの差が強まる明度対比、あざやかさの差が強まる彩度対比、補色どうしが鮮明になる補色対比、境目のきわで明暗の差が強まる縁辺対比などがある。',
     level: '重要',
     relatedTerms: ['assimilation', 'complementary', 'area-effect'],
   },

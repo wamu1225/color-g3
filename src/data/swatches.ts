@@ -106,10 +106,10 @@ export const swatchSets: Record<string, SwatchSet> = {
   'idiomatic-wa': {
     chips: [
       { color: '#fce2e4', name: '桜色' },
-      { color: '#c9586f', name: '紅梅色' },
-      { color: '#aacf53', name: '萌黄色' },
-      { color: '#00a3af', name: '浅葱色（あさぎいろ）' },
-      { color: '#e95464', name: '珊瑚色' },
+      { color: '#dc8a8d', name: '紅梅色' },
+      { color: '#94ab27', name: '萌黄色' },
+      { color: '#00889e', name: '浅葱色（あさぎいろ）' },
+      { color: '#ff8990', name: '珊瑚色' },
       { color: '#1e50a2', name: '瑠璃色（るりいろ）' },
     ],
     approxNote: true,
@@ -124,26 +124,26 @@ export const swatchSets: Record<string, SwatchSet> = {
       ] },
       { label: '隣接色相配色（すぐとなり）', chips: [
         { color: '#c0392b', name: '赤' },
-        { color: '#d35400', name: '赤みのだいだい' },
+        { color: '#e0401c', name: '黄みの赤（3:yR）' },
       ] },
       { label: '類似色相配色（近い）', chips: [
         { color: '#c0392b', name: '赤' },
-        { color: '#e8820c', name: 'だいだい' },
+        { color: '#e8820c', name: 'だいだい（5:O）' },
       ] },
       { label: '中差色相配色（やや離れる）', chips: [
         { color: '#c0392b', name: '赤' },
-        { color: '#8bab2e', name: '黄緑' },
+        { color: '#f2c811', name: '黄（8:Y）' },
       ] },
       { label: '対照色相配色（かなり離れる）', chips: [
         { color: '#c0392b', name: '赤' },
-        { color: '#3a8a4f', name: '緑' },
+        { color: '#3a8a4f', name: '緑（12:G）' },
       ] },
       { label: '補色色相配色（正反対）', chips: [
         { color: '#c0392b', name: '赤' },
-        { color: '#2a9d8f', name: '青緑' },
+        { color: '#2a9d8f', name: '青緑（14:BG）' },
       ] },
     ],
-    caption: '赤を基準に、色相環での距離が離れるほど対比が強くなる例です。色相差が小さい配色ほどまとまりやすく、大きい配色ほど対比がはっきりします。',
+    caption: '赤（2:R）を基準に、色相環での距離が離れるほど対比が強くなる例です。色相差が小さい配色ほどまとまりやすく、大きい配色ほど対比がはっきりします。',
   },
 
   'tone-schemes': {
@@ -198,10 +198,10 @@ export const swatchSets: Record<string, SwatchSet> = {
   'idiomatic-foreign': {
     chips: [
       { color: '#00a86b', name: 'エメラルドグリーン' },
-      { color: '#0047ab', name: 'コバルトブルー' },
-      { color: '#800000', name: 'マルーン' },
-      { color: '#e2725b', name: 'テラコッタ' },
-      { color: '#f0e68c', name: 'カーキ' },
+      { color: '#0064a3', name: 'コバルトブルー' },
+      { color: '#66272f', name: 'マルーン' },
+      { color: '#aa5348', name: 'テラコッタ' },
+      { color: '#97743b', name: 'カーキー' },
     ],
     approxNote: true,
     caption: '外国語に由来する外来色名の例。',

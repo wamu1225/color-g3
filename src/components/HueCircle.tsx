@@ -26,7 +26,7 @@ const HUES: { no: number; symbol: string; name: string; hsl: string }[] = [
   { no: 17, symbol: 'B', name: '青', hsl: 'hsl(210 75% 50%)' },
   { no: 18, symbol: 'B', name: '青', hsl: 'hsl(220 75% 52%)' },
   { no: 19, symbol: 'pB', name: '紫みの青', hsl: 'hsl(235 65% 55%)' },
-  { no: 20, symbol: 'V', name: 'すみれ', hsl: 'hsl(255 55% 55%)' },
+  { no: 20, symbol: 'V', name: '青紫', hsl: 'hsl(255 55% 55%)' },
   { no: 21, symbol: 'bP', name: '青みの紫', hsl: 'hsl(270 50% 52%)' },
   { no: 22, symbol: 'P', name: '紫', hsl: 'hsl(290 50% 50%)' },
   { no: 23, symbol: 'rP', name: '赤みの紫', hsl: 'hsl(312 60% 50%)' },
