@@ -13,8 +13,8 @@ export const EXAM_CONFIG = {
   format: 'マークシート方式', // 3級は記述・2次試験なし
   fullScore: 200, // 満点
   passingScoreLabel: '200点満点の140点前後（問題の難易度により多少変動）',
-  fee: 7000, // 検定料（税込・円）2025年度時点
-  feeLabel: '7,000円（税込）',
+  fee: 7000, // 検定料（税込・円）2026年12月時点
+  feeLabel: '7,000円（税込、2026年12月時点）',
 
   // 受験資格
   eligibility: '制限なし。年齢・学歴を問わず、どなたでも何級からでも受検できる（併願も可能）。',
@@ -24,11 +24,12 @@ export const EXAM_CONFIG = {
   summerMonth: 6, // 夏期＝6月
   winterMonth: 11, // 冬期＝11月
 
-  // 2026年度日程（aft.or.jp スケジュールで確認）
-  schedule2026: {
-    summerExamDate: '2026年6月28日（日）',
-    summerApplication: '2026年4月1日（水）〜5月21日（木）',
-    winterExamDate: '2026年11月8日（日）',
-    winterApplication: '2026年8月10日（月）〜10月1日（木）',
+  // 2027年度日程（2026-12-19 に aft.or.jp/exam-orders で確認）
+  scheduleYear: '2027年度',
+  schedule: {
+    summerExamDate: '2027年6月27日（日）10:30〜11:30',
+    summerApplication: '2027年4月1日（木）〜5月20日（木）',
+    winterExamDate: '2027年11月14日（日）10:00〜11:00',
+    winterApplication: '2027年8月16日（月）〜10月7日（木）',
   },
 } as const;

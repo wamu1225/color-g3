@@ -236,12 +236,12 @@ writePage('glossary', '用語集', '色彩検定3級の範囲の用語をやさ�
   { '@context': 'https://schema.org', '@type': 'DefinedTermSet', name: '色彩検定3級 用語集', url: `${BASE_URL}/glossary/`, inLanguage: 'ja' });
 
 // ── 試験ガイド ──────────────────────────────────
-const s = EXAM_CONFIG.schedule2026;
+const s = EXAM_CONFIG.schedule;
 writePage('guide', '試験ガイド', '色彩検定3級の試験概要・出題形式・試験時間・合格基準・受験資格・年間スケジュールと学習の進め方を、公式情報をもとに整理。',
   `${banner}${articleOpen}
   <nav style="margin-bottom:14px"><a href="${BASE}/" style="color:#8c2f39;text-decoration:none">← ホームへ戻る</a></nav>
   <h1 style="font-size:1.6rem;font-weight:700;border-bottom:2px solid #8c2f39;padding-bottom:8px;margin-bottom:18px">色彩検定3級 試験ガイド</h1>
-  <p style="color:#5b554d;margin-bottom:18px">${EXAM_CONFIG.organizer}が実施する、${EXAM_CONFIG.patronage}の検定です。日程・検定料・合格基準は年度・回ごとに変わるため、申込前に必ず公式サイトでご確認ください。</p>
+  <p style="color:#5b554d;margin-bottom:18px">${EXAM_CONFIG.organizer}が実施する、${EXAM_CONFIG.patronage}の検定です。日程・検定料・合格基準は年度・回ごとに変わるため、申込前に必ず<a href="https://www.aft.or.jp/exam-orders" style="color:#8c2f39">色彩検定協会の受検案内</a>でご確認ください。</p>
   <ul style="color:#2a2622;line-height:2">
     <li>実施団体：${EXAM_CONFIG.organizer}（${EXAM_CONFIG.patronage}）</li>
     <li>出題形式：${EXAM_CONFIG.format}（3級は記述・2次試験なし）</li>
@@ -251,7 +251,7 @@ writePage('guide', '試験ガイド', '色彩検定3級の試験概要・出題�
     <li>受験資格：${EXAM_CONFIG.eligibility}</li>
     <li>実施時期：${EXAM_CONFIG.frequency}（夏期＝${EXAM_CONFIG.summerMonth}月・冬期＝${EXAM_CONFIG.winterMonth}月）</li>
   </ul>
-  <h2 style="font-size:1.15rem;margin:22px 0 8px">2026年度の日程</h2>
+  <h2 style="font-size:1.15rem;margin:22px 0 8px">${EXAM_CONFIG.scheduleYear}の日程</h2>
   <ul style="color:#2a2622;line-height:2">
     <li>夏期：${s.summerExamDate}（申込 ${s.summerApplication}）</li>
     <li>冬期：${s.winterExamDate}（申込 ${s.winterApplication}）</li>

@@ -446,7 +446,7 @@ function GlossaryPage({ navigate }: { navigate: (r: Route) => void }) {
 
 // ── Guide ──────────────────────────────────────
 function GuidePage({ navigate }: { navigate: (r: Route) => void }) {
-  const s = EXAM_CONFIG.schedule2026;
+  const s = EXAM_CONFIG.schedule;
   return (
     <div className="guide">
       <h1>色彩検定3級 試験ガイド</h1>
@@ -466,7 +466,7 @@ function GuidePage({ navigate }: { navigate: (r: Route) => void }) {
         </table>
       </div>
 
-      <h2>2026年度の日程</h2>
+      <h2>{EXAM_CONFIG.scheduleYear}の日程</h2>
       <div className="table-wrap">
         <table>
           <thead><tr><th></th><th>試験日</th><th>申込期間</th></tr></thead>
@@ -480,7 +480,7 @@ function GuidePage({ navigate }: { navigate: (r: Route) => void }) {
       <h2>学習の進め方</h2>
       <p>本サイトは公式テキストの分野構成に沿って6章に分け、各モジュールに10問の確認問題を用意しています。特に配点を分けやすいのは、PCCSの色相環とトーンを「自分で描けるようにする」ことと、配色技法・対比/同化など混同しやすい用語の区別です。色相環とトーンマップは図を見ながら、本文の確認問題で定着させていきましょう。</p>
 
-      <p className="notice">※本サイトは個人が運営する学習支援サイトであり、{EXAM_CONFIG.organizer}の公式サイトではありません。最新かつ正確な試験情報は公式サイトでご確認ください。</p>
+      <p className="notice">※本サイトは個人が運営する学習支援サイトであり、{EXAM_CONFIG.organizer}の公式サイトではありません。最新かつ正確な試験情報は<a href="https://www.aft.or.jp/exam-orders" target="_blank" rel="noopener noreferrer">色彩検定協会の受検案内</a>でご確認ください。</p>
       <p className="back"><a className="btn" href={hrefFor({ view: 'home' })} onClick={(e) => { e.preventDefault(); navigate({ view: 'home' }); }}>← ホームへ戻る</a></p>
     </div>
   );
