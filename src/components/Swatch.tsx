@@ -35,7 +35,7 @@ export default function Swatch({ setKey }: { setKey: string }) {
           ))}
         </div>
       ) : (
-        <div className="swatch-row">{(set.chips || []).map((c, i) => <Chip key={i} chip={c} />)}</div>
+        <div className={set.nowrap ? 'swatch-row swatch-scale' : 'swatch-row'}>{(set.chips || []).map((c, i) => <Chip key={i} chip={c} />)}</div>
       )}
       {(set.caption || set.approxNote) && (
         <figcaption className="viz-caption">

@@ -11,6 +11,8 @@ export interface SwatchSet {
   chips?: SwatchChip[];
   /** グループ分けした並び */
   groups?: SwatchGroup[];
+  /** 段階を示すスケールは、狭い画面でも折り返さず1列に並べる */
+  nowrap?: boolean;
   /** 図の下の補足 */
   caption?: string;
   /** 慣用色名など「正確な色は公式テキストで」の注記を出すか */
@@ -21,7 +23,7 @@ export const swatchSets: Record<string, SwatchSet> = {
   'basic-colors': {
     chips: [
       { color: '#c0392b', name: '赤' },
-      { color: '#e8820c', name: 'だいだい' },
+      { color: '#e8820c', name: '黄赤' },
       { color: '#f2c811', name: '黄' },
       { color: '#3a8a4f', name: '緑' },
       { color: '#2b79b8', name: '青' },
@@ -63,6 +65,7 @@ export const swatchSets: Record<string, SwatchSet> = {
   },
 
   'value-scale': {
+    nowrap: true,
     chips: [
       { color: '#ffffff', name: '高明度' },
       { color: '#cfcfcf', name: '' },
@@ -74,6 +77,7 @@ export const swatchSets: Record<string, SwatchSet> = {
   },
 
   'chroma-scale': {
+    nowrap: true,
     chips: [
       { color: '#8f8f8f', name: '低彩度' },
       { color: '#b07a76', name: '' },
@@ -100,7 +104,7 @@ export const swatchSets: Record<string, SwatchSet> = {
         { color: '#2a9d8f', name: '青緑' },
       ] },
     ],
-    caption: '暖色は暖かく進出・膨張、寒色は冷たく後退・収縮の効果と結びつく。',
+    caption: '暖色は暖かく進出、寒色は冷たく後退の効果と結びつく。大きく見えるか（膨張・収縮）は主に明度で決まる。',
   },
 
   'idiomatic-wa': {

@@ -112,6 +112,8 @@
 .swatch-viz { max-width: 560px; }
 .swatch-row { display: flex; flex-wrap: wrap; gap: 0.7rem; justify-content: center; }
 .swatch-chip { display: flex; flex-direction: column; align-items: center; width: 84px; }
+.swatch-scale { flex-wrap: nowrap; gap: 0.35rem; }
+.swatch-scale .swatch-chip { flex: 1 1 0; min-width: 0; max-width: 84px; }
 .swatch-color { width: 100%; height: 46px; border-radius: 6px; box-shadow: inset 0 0 0 1px rgba(0,0,0,0.04); }
 .swatch-name { font-size: 0.82rem; font-weight: 600; margin-top: 0.35rem; text-align: center; line-height: 1.3; }
 .swatch-note { font-size: 0.72rem; color: var(--ink-faint); text-align: center; line-height: 1.3; }

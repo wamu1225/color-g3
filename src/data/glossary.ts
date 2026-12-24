@@ -75,7 +75,7 @@ export const glossary: Record<string, Term> = {
   'dull-color': {
     id: 'dull-color',
     term: '濁色（だくしょく／中間色）',
-    explanation: '純色に灰色を混ぜて、彩度を落とした濁りのある色。中間色とも呼ぶ。清色（白か黒だけを混ぜた澄んだ色）と区別して覚える。',
+    explanation: '純色に灰色を混ぜて、彩度を落とした濁りのある色。中間色とも呼ぶ。清色（白だけ、または黒だけを混ぜた澄んだ色）と区別して覚える。',
     level: '重要',
     relatedTerms: ['pure-color', 'clear-color'],
   },
@@ -128,7 +128,7 @@ export const glossary: Record<string, Term> = {
   'additive-mixing': {
     id: 'additive-mixing',
     term: '加法混色（かほうこんしょく）',
-    explanation: '光を重ねるほど明るくなる混色。赤（R）・緑（G）・青（B）の光の三原色を重ねると白に近づく。テレビやスマホの画面、舞台照明などがこのしくみで色を作っている。',
+    explanation: '光を重ねるほど明るくなる混色。赤（R）・緑（G）・青（B）の光の三原色を重ねると白に近づく。舞台照明のように光を重ねるのが同時加法混色、テレビやスマホの画面のように小さな光の点を並べるのが併置加法混色。',
     level: '重要',
     relatedTerms: ['subtractive-mixing'],
   },
@@ -151,7 +151,7 @@ export const glossary: Record<string, Term> = {
   'contrast': {
     id: 'contrast',
     term: '対比（たいひ）',
-    explanation: '近くにある色どうしが影響し合い、違いが強調されて見える現象。色みの差が強まる色相対比、明るさの差が強まる明度対比、あざやかさの差が強まる彩度対比、補色どうしが鮮明になる補色対比、境目のきわで明暗の差が強まる縁辺対比などがある。',
+    explanation: '近くにある色どうしが影響し合い、違いが強調されて見える現象。色みの差が強まる色相対比、明るさの差が強まる明度対比、あざやかさの差が強まる彩度対比、補色どうしが鮮明になる補色対比、境目のきわで明暗の差が強まる縁辺対比などがある。これらは色を同時に並べて見る同時対比で、ある色を見たあとに別の色を見るときに残像の影響で起こる継時対比もある。',
     level: '重要',
     relatedTerms: ['assimilation', 'complementary', 'area-effect'],
   },
@@ -174,7 +174,7 @@ export const glossary: Record<string, Term> = {
   'warm-cool': {
     id: 'warm-cool',
     term: '暖色・寒色・中性色',
-    explanation: '赤やオレンジのように暖かさを感じる色が暖色、青や青緑のように冷たさを感じる色が寒色、緑や紫のようにどちらともいえない色が中性色。暖色は進出・膨張、寒色は後退・収縮の効果と結びつけて覚えるとよい。',
+    explanation: '赤やオレンジのように暖かさを感じる色が暖色、青や青緑のように冷たさを感じる色が寒色、緑や紫のようにどちらともいえない色が中性色。暖色は進出、寒色は後退の効果と結びつけて覚えるとよい。大きさの見え方（膨張・収縮）は、色相より明度で決まる。',
     level: '重要',
     relatedTerms: ['advancing-receding', 'expansion-contraction'],
   },
@@ -195,7 +195,7 @@ export const glossary: Record<string, Term> = {
   'excitement-calm': {
     id: 'excitement-calm',
     term: '興奮色・沈静色',
-    explanation: '気持ちを高ぶらせる色が興奮色（あざやかな暖色）、落ち着かせる色が沈静色（青などの寒色）。空間や場面の気分づくりに使われる。',
+    explanation: '気持ちを高ぶらせる色が興奮色（あざやかな暖色）、落ち着かせる色が沈静色（青などの寒色で、彩度の低い色に多い）。空間や場面の気分づくりに使われる。',
     level: '応用',
     relatedTerms: ['warm-cool'],
   },
@@ -225,14 +225,14 @@ export const glossary: Record<string, Term> = {
   'dominant-color': {
     id: 'dominant-color',
     term: 'ドミナントカラー配色',
-    explanation: 'ひとつの色相で全体を支配（ドミナント）し、トーンを変えて変化をつける多色配色。色相がそろっているので、まとまりがありながら単調になりにくい。',
+    explanation: '同一または類似の色相で全体を支配（ドミナント）し、トーンを変えて変化をつける多色配色。色相がそろっているので、まとまりがありながら単調になりにくい。',
     level: '応用',
     relatedTerms: ['dominant-tone', 'tone-on-tone'],
   },
   'dominant-tone': {
     id: 'dominant-tone',
     term: 'ドミナントトーン配色',
-    explanation: 'トーンをそろえて全体を支配し、色相を変えて変化をつける多色配色。同じトーンが持つイメージ（やわらかい・あざやかなど）を全体に印象づけられる。ドミナントカラーと対で覚える。',
+    explanation: '同一または類似のトーンで全体を支配し、色相を変えて変化をつける多色配色。同じトーンが持つイメージ（やわらかい・あざやかなど）を全体に印象づけられる。ドミナントカラーと対で覚える。',
     level: '応用',
     relatedTerms: ['dominant-color', 'tone-in-tone'],
   },
@@ -246,7 +246,7 @@ export const glossary: Record<string, Term> = {
   'tone-in-tone': {
     id: 'tone-in-tone',
     term: 'トーンイントーン配色',
-    explanation: 'トーンをそろえ、色相は自由に選ぶ配色。明度が近いので全体がやわらかくまとまり、トーンの持つイメージが共通の雰囲気をつくる。トーンオントーンと混同しやすいので、「オン＝色相そろえ明度差」「イン＝トーンそろえ」と区別する。',
+    explanation: 'トーンをそろえ、色相は自由に選ぶ配色。調子が共通するので全体がまとまり、トーンの持つイメージが共通の雰囲気をつくる。トーンオントーンと混同しやすいので、「オン＝色相そろえ明度差」「イン＝トーンそろえ」と区別する。',
     level: '応用',
     relatedTerms: ['tone-on-tone', 'dominant-tone'],
   },
@@ -269,7 +269,7 @@ export const glossary: Record<string, Term> = {
   'basic-color-name': {
     id: 'basic-color-name',
     term: '基本色名（きほんしきめい）',
-    explanation: '赤・黄・緑・青・白・黒のように、色を大きく分類するための基本となる色名。系統色名や慣用色名の土台になる。',
+    explanation: '赤・黄・緑・青・白・黒のように、色を大きく分類するための基本となる色名。系統色名や慣用色名の土台になる。JISの物体色の色名では、有彩色10（赤・黄赤・黄・黄緑・緑・青緑・青・青紫・紫・赤紫）と無彩色3（白・灰色・黒）の13が基本色名。',
     level: '重要',
     relatedTerms: ['systematic-color-name', 'idiomatic-color-name'],
   },

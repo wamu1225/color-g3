@@ -160,21 +160,13 @@ function Assimilation() {
   );
 }
 
-// グラデーション：色相を少しずつ変化させて並べる
+// グラデーション：色票を少しずつ色相を変えて段階的に並べる
 function GradationHue() {
+  const steps = ['#d32f2f', '#e8640c', '#eb9a0f', '#f2c811', '#93a92f', '#3a8a4f', '#2b79b8'];
   return (
-    <Figure label="グラデーション配色。色相（または明度・彩度）を少しずつ段階的に変化させ、連続した流れをつくる。">
-      <svg viewBox="0 0 240 60" width="100%" role="img" aria-label="グラデーションの模式図">
-        <defs>
-          <linearGradient id="grad-hue" x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0%" stopColor="#d32f2f" />
-            <stop offset="25%" stopColor="#e8820c" />
-            <stop offset="50%" stopColor="#f2c811" />
-            <stop offset="75%" stopColor="#3a8a4f" />
-            <stop offset="100%" stopColor="#2b79b8" />
-          </linearGradient>
-        </defs>
-        <rect x="0" y="0" width="240" height="60" rx="8" fill="url(#grad-hue)" />
+    <Figure label="色相のグラデーション配色の例。赤から青へ、色票を少しずつ色相を変えながら段階的に並べている。">
+      <svg viewBox="0 0 240 60" width="100%" role="img" aria-label="色相を段階的に変えた7枚の色票">
+        {steps.map((c, i) => <rect key={c} x={i * 34.5} y="0" width="33" height="60" rx="3" fill={c} />)}
       </svg>
     </Figure>
   );
