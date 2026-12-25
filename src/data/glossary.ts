@@ -31,7 +31,7 @@ export const glossary: Record<string, Term> = {
   'chroma': {
     id: 'chroma',
     term: '彩度（さいど／Chroma・Saturation）',
-    explanation: '色の「あざやかさ」の度合い。彩度が高いほど純粋で鮮明な色になり、低いほど灰色みを帯びてくすんで見える。無彩色は彩度を持たない（彩度ゼロ）。各色相のなかで最も彩度が高い色を純色と呼ぶ。',
+    explanation: '色の「あざやかさ」の度合い。彩度が高いほど純粋で鮮明な色になり、低いほど色みが弱くなって無彩色に近づく（中くらいの明るさでは、灰色がかってくすんで見える）。無彩色は彩度を持たない（彩度ゼロ）。各色相のなかで最も彩度が高い色を純色と呼ぶ。',
     level: '基礎',
     relatedTerms: ['three-attributes', 'value', 'pure-color'],
   },
