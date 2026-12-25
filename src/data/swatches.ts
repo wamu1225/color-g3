@@ -111,7 +111,7 @@ export const swatchSets: Record<string, SwatchSet> = {
     chips: [
       { color: '#fce2e4', name: '桜色' },
       { color: '#dc8a8d', name: '紅梅色' },
-      { color: '#94ab27', name: '萌黄色' },
+      { color: '#94ab27', name: '萌黄' },
       { color: '#00889e', name: '浅葱色（あさぎいろ）' },
       { color: '#ff8990', name: '珊瑚色' },
       { color: '#1e50a2', name: '瑠璃色（るりいろ）' },
